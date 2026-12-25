@@ -9,7 +9,7 @@ const SOURCE = {
   estimated: "estimated range",
   none: "no range available",
 };  
- 
+
 export default function Result() {
   const { state } = useLocation();
   const [result, setResult] = useState(state?.result);
